@@ -79,7 +79,7 @@ library
       base >=4.17.2.1 && <4.22
     , hedgehog >=1.4 && <1.8
     , incipit-core >=0.4.1.0 && <0.8
-    , path >=0.9.1 && <0.10
+    , path >=0.9.1 && <0.11
     , path-io >=1.6.3 && <1.9
     , polysemy >=1.9.1.0 && <1.10
     , tasty >=1.5.2 && <1.6
@@ -140,7 +140,7 @@ test-suite polysemy-test-test
       base >=4.17.2.1 && <4.22
     , hedgehog >=1.4 && <1.8
     , incipit-core >=0.4.1.0 && <0.8
-    , path >=0.9.1 && <0.10
+    , path >=0.9.1 && <0.11
     , polysemy >=1.9.1.0 && <1.10
     , polysemy-test <0.12
     , tasty >=1.5.2 && <1.6

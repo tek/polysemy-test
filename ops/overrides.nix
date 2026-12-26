@@ -53,6 +53,63 @@ mkDerivation {
 ;
 }
 ;
+    path = {
+  meta = {
+    sha256 = "1iakgln6p66knzknhqh4jbv4jxx3p6y2kv1f2yddi39ssg5rybzs";
+    url = "https://hackage.haskell.org";
+    ver = "0.10.0";
+  };
+  drv = { mkDerivation, aeson, base, bytestring, deepseq, exceptions
+, filepath, genvalidity, genvalidity-hspec, hashable, hspec, lib
+, QuickCheck, should-not-typecheck, template-haskell, text
+, validity-bytestring
+}:
+mkDerivation {
+  pname = "path";
+  version = "0.10.0";
+  src = /nix/store/2qvy7jni1pylaacfx4yrxx1s3scxsp3s-source;
+  libraryHaskellDepends = [
+    aeson base deepseq exceptions filepath hashable template-haskell
+    text
+  ];
+  testHaskellDepends = [
+    aeson base bytestring exceptions filepath genvalidity
+    genvalidity-hspec hspec QuickCheck should-not-typecheck
+    template-haskell validity-bytestring
+  ];
+  doHaddock = false;
+  description = "Support for well-typed paths";
+  license = lib.licenses.bsd3;
+}
+;
+}
+;
+    path-io = {
+  meta = {
+    sha256 = "063ma7gzqr5c6s8a1yv72jgll3xdajvgclbc8w0ddmqgcrb62x2k";
+    url = "https://hackage.haskell.org";
+    ver = "1.8.2";
+  };
+  drv = { mkDerivation, base, containers, directory, dlist, exceptions
+, filepath, hspec, lib, path, temporary, time, transformers
+, unix-compat
+}:
+mkDerivation {
+  pname = "path-io";
+  version = "1.8.2";
+  src = /nix/store/y2n6qszdsqdfhhbw4fl146qzyj1sa7zb-source;
+  libraryHaskellDepends = [
+    base containers directory dlist exceptions filepath path temporary
+    time transformers unix-compat
+  ];
+  testHaskellDepends = [ base exceptions hspec path unix-compat ];
+  homepage = "https://github.com/mrkkrp/path-io";
+  description = "Interface to ‘directory’ package for users of ‘path’";
+  license = lib.licenses.bsd3;
+}
+;
+}
+;
     tasty = {
   meta = {
     sha256 = "1h1myhp1g5y6iwzx0m29w5s7vpay9cm3c83jr4g2c4mpjjyqixil";

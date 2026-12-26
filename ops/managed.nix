@@ -15,7 +15,7 @@
       };
       path = {
         lower = "0.9.1";
-        upper = "0.10";
+        upper = "0.11";
       };
       path-io = {
         lower = "1.6.3";
@@ -48,7 +48,7 @@
       base = "4.21.0.0";
       hedgehog = "1.7";
       incipit-core = "0.7.0.2";
-      path = "0.9.6";
+      path = "0.10.0";
       path-io = "1.8.2";
       polysemy = "1.9.2.0";
       tasty = "1.5.5";
@@ -90,6 +90,16 @@
       incipit-core = {
         version = "0.7.0.2";
         hash = "0izgrcc75icfv9hncrcp5dwc40ydjvc3p2xi10n221nkan6wq6hc";
+        repo = "hackage.haskell.org";
+      };
+      path = {
+        version = "0.10.0";
+        hash = "1iakgln6p66knzknhqh4jbv4jxx3p6y2kv1f2yddi39ssg5rybzs";
+        repo = "hackage.haskell.org";
+      };
+      path-io = {
+        version = "1.8.2";
+        hash = "063ma7gzqr5c6s8a1yv72jgll3xdajvgclbc8w0ddmqgcrb62x2k";
         repo = "hackage.haskell.org";
       };
       tasty = {
